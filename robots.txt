@@ -1,0 +1,7 @@
+# robots.txt — arama motoru botları için kurallar
+# Sitemap: https://erturksolarenerji.com/sitemap.xml
+
+User-agent: *
+Allow: /
+
+Sitemap: https://erturksolarenerji.com/sitemap.xml
